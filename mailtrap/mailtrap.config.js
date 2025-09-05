@@ -5,7 +5,6 @@ import { MailtrapClient } from "mailtrap";
 
 dotenv.config();
 
-
 export const mailtrapClient = new MailtrapClient({
   endpoint: process.env.MAILTRAP_ENDPOINT || "https://send.api.mailtrap.io",
   token: process.env.MAILTRAP_TOKEN,
